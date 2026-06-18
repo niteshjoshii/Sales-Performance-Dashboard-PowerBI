@@ -27,7 +27,19 @@ This project presents an interactive Sales Performance Dashboard developed using
 
 ## Dashboard Preview
 
-(Add your screenshot here)
+### Overview Page
+![Overview](PROJECT%201%20IMG%201.png)
+
+### Sales Analysis
+![Sales Analysis](IMG%202.png)
+
+### Profit Analysis
+![Profit Analysis](IMG%203.png)
+
+### Product Analysis
+![Product Analysis](IMG%204.png)
+
+
 
 ## Project Files
 
